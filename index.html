@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selected Projects | Lennart John Baals</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --accent: #f59e0b;
+            --dark: #0f172a;
+            --gray-700: #334155;
+            --gray-500: #64748b;
+            --gray-200: #e2e8f0;
+            --gray-100: #f1f5f9;
+            --background: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--background);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .navbar {
+            background: var(--dark);
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar a { color: var(--white); text-decoration: none; font-weight: 600; }
+        .navbar-links { display: flex; gap: 20px; }
+        .navbar-links a { color: #94a3b8; font-size: 14px; font-weight: 400; }
+        .navbar-links a:hover { color: var(--white); }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary), #1e40af);
+            color: var(--white);
+            padding: 60px 24px;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 36px; margin-bottom: 12px; }
+        .hero p { font-size: 18px; opacity: 0.9; max-width: 600px; margin: 0 auto; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 24px; }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--dark);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .project-card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: 12px;
+            padding: 24px;
+            transition: all 0.2s;
+        }
+
+        .project-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 8px 24px rgba(59, 130, 246, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .project-card .icon {
+            width: 48px;
+            height: 48px;
+            background: var(--gray-100);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+
+        .project-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .project-card h3 a { color: var(--dark); text-decoration: none; }
+        .project-card h3 a:hover { color: var(--primary); }
+
+        .project-card p {
+            font-size: 14px;
+            color: var(--gray-700);
+            margin-bottom: 16px;
+        }
+
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+        .tag {
+            background: var(--gray-100);
+            color: var(--gray-700);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .links { display: flex; gap: 16px; }
+        .links a {
+            font-size: 14px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .links a:hover { text-decoration: underline; }
+
+        .skills-section { margin-top: 60px; }
+        .skills-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+        .skill {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--gray-500);
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 28px; }
+            .project-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="https://lennartjohnbaals.github.io/">Lennart John Baals</a>
+        <div class="navbar-links">
+            <a href="https://lennartjohnbaals.github.io/">Portfolio</a>
+            <a href="https://github.com/LennartJohnBaals">GitHub</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Selected Projects</h1>
+        <p>Curated portfolio of research projects spanning credit risk, graph ML, and digital finance analytics.</p>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Research Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="icon">$</div>
+                <h3><a href="https://lennartjohnbaals.github.io/p2p-model-bondora/">P2P Lending Analytics</a></h3>
+                <p>Credit-risk modeling on Bondora data using machine learning. Reproducible notebooks and analysis pipeline for P2P lending market research.</p>
+                <div class="tags">
+                    <span class="tag">Credit Risk</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Bondora</span>
+                    <span class="tag">SNSF</span>
+                </div>
+                <div class="links">
+                    <a href="https://lennartjohnbaals.github.io/p2p-model-bondora/">View Project</a>
+                    <a href="https://github.com/LennartJohnBaals/p2p-model-bondora">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="icon">N</div>
+                <h3><a href="https://lennartjohnbaals.github.io/Narrative-Digital-Finance/">Narrative Digital Finance</a></h3>
+                <p>A Tale of Structural Breaks, Bubbles & Market Narratives. SNSF and EU Horizon Europe funded research on digital finance narratives.</p>
+                <div class="tags">
+                    <span class="tag">SNSF</span>
+                    <span class="tag">EU Horizon</span>
+                    <span class="tag">Bubbles</span>
+                    <span class="tag">Crypto</span>
+                </div>
+                <div class="links">
+                    <a href="https://lennartjohnbaals.github.io/Narrative-Digital-Finance/">View Project</a>
+                    <a href="https://github.com/LennartJohnBaals/Narrative-Digital-Finance">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="icon">C</div>
+                <h3><a href="https://lennartjohnbaals.github.io/COST-Fintech-AI-in-Finance/">COST Action CA19130</a></h3>
+                <p>Fintech and Artificial Intelligence in Finance. European research network with 426 members across 48 countries.</p>
+                <div class="tags">
+                    <span class="tag">COST Action</span>
+                    <span class="tag">EU Network</span>
+                    <span class="tag">FinTech</span>
+                </div>
+                <div class="links">
+                    <a href="https://lennartjohnbaals.github.io/COST-Fintech-AI-in-Finance/">View Project</a>
+                    <a href="https://github.com/LennartJohnBaals/COST-Fintech-AI-in-Finance">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="icon">T</div>
+                <h3><a href="https://lennartjohnbaals.github.io/MSCA_IRP16/">MSCA IRP16</a></h3>
+                <p>Time Series Forecasting & Explainability in Financial Markets. Marie Sklodowska-Curie Actions research on explainable AI.</p>
+                <div class="tags">
+                    <span class="tag">MSCA</span>
+                    <span class="tag">Time Series</span>
+                    <span class="tag">XAI</span>
+                    <span class="tag">BERT</span>
+                </div>
+                <div class="links">
+                    <a href="https://lennartjohnbaals.github.io/MSCA_IRP16/">View Project</a>
+                    <a href="https://github.com/LennartJohnBaals/MSCA_IRP16">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="icon">M</div>
+                <h3><a href="https://lennartjohnbaals.github.io/MSCA_IRP17/">MSCA IRP17</a></h3>
+                <p>Mean-Variance Optimization Research. Portfolio optimization methodologies and computational approaches.</p>
+                <div class="tags">
+                    <span class="tag">MSCA</span>
+                    <span class="tag">MVO</span>
+                    <span class="tag">Portfolio</span>
+                </div>
+                <div class="links">
+                    <a href="https://lennartjohnbaals.github.io/MSCA_IRP17/">View Project</a>
+                    <a href="https://github.com/LennartJohnBaals/MSCA_IRP17">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-section">
+            <h2 class="section-title">Skills & Tools</h2>
+            <div class="skills-grid">
+                <span class="skill">Python</span>
+                <span class="skill">Machine Learning</span>
+                <span class="skill">Graph Neural Networks</span>
+                <span class="skill">Credit Risk Modeling</span>
+                <span class="skill">Time Series Analysis</span>
+                <span class="skill">Explainable AI</span>
+                <span class="skill">LaTeX</span>
+                <span class="skill">Jupyter Notebooks</span>
+                <span class="skill">Git</span>
+                <span class="skill">Reproducible Research</span>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Lennart John Baals | <a href="https://lennartjohnbaals.github.io/" style="color: var(--primary);">Back to Portfolio</a></p>
+    </footer>
+</body>
+</html>
